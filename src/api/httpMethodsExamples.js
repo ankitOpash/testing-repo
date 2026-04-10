@@ -1,14 +1,14 @@
 import { jsonPlaceholderClient } from "./usersApi";
 
 /**
- * ========== AXIOS — HTTP methods cheat sheet (interview) ==========
+ * ========== AXIOS|_sk-proj-0sQS-|     — HTTP methods cheat sheet (interview) ==========
  *
  * GET    — data READ    → axios.get(url, { params: { key: 'val' } })  // query string ?key=val
  * POST   — CREATE       → axios.post(url, bodyObject)                  // body JSON
  * PUT    — full UPDATE  → axios.put(url, fullResourceObject)            // poora resource bhejo
  * PATCH  — partial      → axios.patch(url, { onlyChangedFields })      // sirf jo change ho
  * DELETE — REMOVE      → axios.delete(url)                             // kabhi body bhi: { data: {} }
- *
+ *_a6bWaFt19nWN5dlZUm_Rkm-KT2JunOeA5T-nQbGbnNWG4oKJu9VhruX-9IqPcTlv0RD7T3BlbkFJ3flV4iymFtsGBYJCqsVNnyK76zdnQnvnkElClAyRZLjHtTGbT_s0oBpxu9YExszs1y8g3t7_kA
  * Response: hamesha res.data (parsed JSON), status → res.status
  * JSONPlaceholder fake API — POST/PUT/DELETE asli server pe save nahi hota, par response same shape milta hai.
  */
