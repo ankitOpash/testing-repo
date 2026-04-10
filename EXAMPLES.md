@@ -51,6 +51,32 @@ curl https://api.openai.com/v1/responses \
     "input": "Hello"
   }'
 
+
+async function callOpenAI() {
+  try {
+    const res = await fetch("https://api.openai.com/v1/responses", {
+      method: "POST",
+      headers: {
+        "Authorization": `Bearer ${apiKey}`,
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        model: "gpt-4.1-mini",
+        input: "let arr = [{name: 'Ankit', marks: 80}, {name: 'Rahul', marks: 60}, {name: 'Ankit', marks: 70}];// Output:{Ankit:150,Rahul:60} give js logic using reduce only code no markdown"
+      })
+    });
+
+    const data = await res.json();
+
+    const text = data.output[0].content[0].text;
+
+    console.log(text);
+  } catch (err) {
+    console.error(err);
+  }
+}
+
+callOpenAI();
 ## External doc
 
 - TanStack Query install / concepts: [React Query — Installation](https://tanstack.com/query/latest/docs/framework/react/installation)
