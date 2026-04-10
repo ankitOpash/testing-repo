@@ -43,6 +43,13 @@ Yeh file sirf **reference** hai: routes, files, aur interview-style topics ka ma
 4. **Axios syntax:** `usersApi.js`, `httpMethodsExamples.js`
 
 ---
+curl https://api.openai.com/v1/responses \
+  -H "Authorization: Bearer sk-xxxxxx" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "gpt-4.1-mini",
+    "input": "Hello"
+  }'
 
 ## External doc
 
